@@ -1,0 +1,27 @@
+# Secrets and environment-specific configuration
+/wp-config.php
+/.env
+/.env.*
+!/wp-config-sample.php
+
+# Runtime state, databases, caches, and generated backups
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/w3tc-config/
+/wp-content/database/
+/wp-content/debug.log
+/wp-content/uploads/*/ai1wm-backups/
+/wp-content/uploads/*/backup*
+/wp-content/uploads/*/*.sql
+/wp-content/uploads/*/*.sql.gz
+/wp-content/uploads/*/*.zip
+
+# Local/editor/OS files
+/.git/
+/.DS_Store
+/**/.DS_Store
+/**/._*
+*.swp
+*.tmp
+*.log
